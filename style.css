@@ -69,7 +69,7 @@ body{
 /* ================= HERO ================= */
 .contain{
   height:100vh;
-  background:url(../img/WindBreaker-S2-KV1-UW-LTR.avif) center/cover;
+  background:url(WindBreaker-S2-KV1-UW-LTR.avif) center/cover;
   display:flex;
   align-items:center;
   padding-left:60px;
